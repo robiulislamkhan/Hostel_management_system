@@ -44,3 +44,4 @@ This console-based project allows managing **students**, **teachers**, **seat bo
 ---
 
 ## 📁 Project Structure
+
